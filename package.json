@@ -1,0 +1,46 @@
+{
+  "name": "doppikit",
+  "version": "0.1.2",
+  "description": "One command. Ready to code.",
+  "type": "module",
+  "bin": {
+    "doppikit": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "verify": "node scripts/verify-templates.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "create",
+    "starter",
+    "vite",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@clack/core": "^1.6.0",
+    "@clack/prompts": "^1.9.0",
+    "@lydell/node-pty": "^1.2.0-beta.19",
+    "@types/node": "^22.20.8",
+    "@xterm/headless": "^6.0.0",
+    "ansis": "^4.6.1",
+    "cli-truncate": "^6.2.1",
+    "cross-spawn": "^8.0.0",
+    "rolldown": "^1.6.0",
+    "string-width": "^9.0.0",
+    "typescript": "~6.0.0",
+    "vitest": "^4.1.12",
+    "wrap-ansi": "^11.0.0"
+  }
+}
