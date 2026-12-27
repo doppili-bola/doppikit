@@ -5,7 +5,7 @@ One command. Ready to code.
 DoppiKit creates a TypeScript project from the framework and tools you pick, installs it and gets out of the way.
 
 ```sh
-npx doppikit
+npx doppikit-cli
 ```
 
 Requires Node.js 22.13 or later.
@@ -25,7 +25,7 @@ Some frameworks need a newer Node.js than DoppiKit itself: Astro 22.23.4, Nuxt 2
 ## Without questions
 
 ```sh
-npx doppikit my-app --framework react --with tailwind,zod,vitest --yes
+npx doppikit-cli my-app --framework react --with tailwind,zod,vitest --yes
 ```
 
 | Option | |
